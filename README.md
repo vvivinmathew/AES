@@ -2,8 +2,8 @@
 # Aim:
 To use Advanced Encryption Standard (AES) Algorithm for a practical application like URL Encryption.
 
-# Register no.: 212224040049
-# Name: Bhuvaneshwaran TU
+# Register no.: 212224040367
+# Name:vivin mathew v
 
 # ALGORITHM:
 AES is based on a design principle known as a substitution–permutation.
